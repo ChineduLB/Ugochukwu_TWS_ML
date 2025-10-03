@@ -1,0 +1,93 @@
+LOCAL URL HOOK: https://chinedu.okoli.ngrok.io
+GOOGLE URL HOOK: https://us-east4-tradingviewwebhooks-338018.cloudfunctions.net/ugo-chukwu
+
+---  COINBASE CRYPTO ALERT ----
+{
+    "Passphrase": "Obinna@20009",	
+    "Account": "DU4960545",
+    "Timenow": "{{timenow}}",	
+    "Exchange": "SMART",	
+    "Ticker": "{{ticker}}",	
+    "Symbol": "{{ticker}}",
+    "Time": "{{time}}",	
+    "Open": "{{open}}",	
+    "High": "{{high}}",	
+    "Low": "{{low}}",	
+    "Close": "{{close}}",
+    "Price": "{{close}}",
+    "EntryPrice":8.43,
+    "EntryLevels":[0.0007138,0.0007456,0.0007816,0.0008133,0.0008471,0.0008902,0.0009485],
+    "SecType": "CRYPTO",
+    "DataType": "CRYPTO",
+    "Currency": "USD",
+    "Volume": "{{volume}}",	
+    "Interval": "{{interval}}",	
+    "Bias": "BUY",
+    "TotalQuantity": 200,
+    "Maxcash": 500,
+    "Tif": "GTC",
+    "Fee": 2.5,
+    "TrailPercentage": 0.1,
+    "Description": "{{ticker}} ALERT"
+}
+
+
+---   KUCOIN -----------
+Crypto Sell
+{
+    "passphrase": "Obinna@20009",
+    "timenow": "{{timenow}}",
+    "exchange": "LbCrypto5000KC",
+    "ticker": "{{ticker}}",
+    "time": "{{time}}",
+    "open": {{open}},
+    "high": {{high}},
+    "low": {{low}},
+    "close": {{close}},
+    "volume": {{volume}},
+    "interval": {{interval}},
+    "position_id": 10200,
+    "bias": "SELL",
+    "sellprice": {{high}},
+    "amount": 16,
+    "description": "ONEUSDT MA3 CrossdN MA7 (1min)"
+}
+
+Crypto Buy
+{
+    "passphrase": "Obinna@20009",
+    "timenow": "{{timenow}}",
+    "exchange": "LbCrypto5000KC",
+    "ticker": "{{ticker}}",
+    "time": "{{time}}",
+    "open": {{open}},
+    "high": {{high}},
+    "low": {{low}},
+    "close": {{close}},
+    "volume": {{volume}},
+    "interval": {{interval}},
+    "position_id": 10200,
+    "bias": "BUY",
+    "buyprice": {{open}},
+    "amount": 16,
+    "description": "ONEUSDT MA3 CrossUp MA7 (1min)"
+}
+
+{
+    "passphrase": "Obinna@20009",
+    "timenow": "{{timenow}}",
+    "exchange": "LbCrypto7000KC",
+    "ticker": "{{ticker}}",
+    "time": "{{time}}",
+    "open": "{{open}}",
+    "high": "{{high}}",
+    "low": "{{low}}",
+    "close": "{{close}}",
+    "volume": "{{volume}}",
+    "interval": "{{interval}}",
+    "position_id": 10200,
+    "bias": "BUY",
+    "buyprice": "{{open}}",
+    "amount": 16,
+    "description": "BTCUSDT BUY ALERT"
+}

@@ -1,0 +1,334 @@
+LOCAL URL HOOK: https://chinedu.okoli.ngrok.io
+GOOGLE URL HOOK: https://us-east4-tradingviewwebhooks-338018.cloudfunctions.net/ugo-chukwu
+
+
+New Stock - BUY ALERT
+-------------------------------------
+{
+    "Passphrase": "Obinna@20009",	
+    "Account": "DU4960545",
+    "Timenow": "{{timenow}}",	
+    "Exchange": "SMART",	
+    "Ticker": "{{ticker}}",	
+    "Symbol": "{{ticker}}",
+    "Time": "{{time}}",	
+    "Open": "{{open}}",	
+    "High": "{{high}}",	
+    "Low": "{{low}}",	
+    "Close": "{{close}}",
+	"Price": "{{close}}",
+	"EntryPrice":	
+    "Volume": "{{volume}}",	
+    "Interval": "{{interval}}",	
+    "Bias": "BUY",
+    "TotalQuantity": 200,
+    "Maxcash": 500,
+    "SecType": "STK",
+    "DataType": "STK",
+    "Currency": "USD",
+    "Tif": "GTC",
+    "Fee": 2.5,
+    "TrailPercentage": 0.1,
+    "Description": "BUY ALERT"
+}
+
+
+New Stock - MKTDATA ALERT
+-------------------------------------
+{
+    "Passphrase": "Obinna@20009",	
+    "Account": "DU4960545",
+    "Timenow": "{{timenow}}",	
+    "Exchange": "SMART",	
+    "Ticker": "{{ticker}}",	
+    "Symbol": "{{ticker}}",
+    "Time": "{{time}}",	
+    "Open": "{{open}}",	
+    "High": "{{high}}",	
+    "Low": "{{low}}",	
+    "Close": "{{close}}",	
+    "Volume": "{{volume}}",	
+    "Interval": "{{interval}}",	
+    "Bias": "BUY",
+    "Price": "{{close}}",
+    "TotalQuantity": 200,
+    "Maxcash": 500,
+    "SecType": "STK",
+    "DataType": "MKTDATA",
+    "Currency": "USD",
+    "Tif": "GTC",
+    "Fee": 2.5,
+    "TrailPercentage": 0.1,
+    "Description": "MKTDATA"
+}
+
+
+New Stock - SELL ALERT
+-------------------------------------
+{
+    "Passphrase": "Obinna@20009",	
+    "Account": "DU4960545",
+    "Timenow": "{{timenow}}",	
+    "Exchange": "SMART",	
+    "Ticker": "{{ticker}}",	
+    "Symbol": "{{ticker}}",
+    "Time": "{{time}}",	
+    "Open": "{{open}}",	
+    "High": "{{high}}",	
+    "Low": "{{low}}",	
+    "Close": "{{close}}",	
+    "Volume": "{{volume}}",	
+    "Interval": "{{interval}}",	
+    "Bias": "SELL",
+    "Price": "{{close}}",
+    "TotalQuantity": 200,
+    "Maxcash": 500,
+    "SecType": "STK",
+    "DataType": "STK",
+    "Currency": "USD",
+    "Tif": "GTC",
+    "Fee": 2.5,
+    "TrailPercentage": 0.1,
+    "Description": "BUY ALERT"
+}
+
+
+
+
+
+{  "RIOT", "MARA", "CVNA", "IQ", "LCID", "TFC", "FHN", "AI", "AFRM" }; 
+
+
+BUY
+{
+    "Passphrase": "Obinna@20009",	
+    "Account": "DU4960545",
+    "Timenow": "{{timenow}}",	
+    "Exchange": "SMART",	
+    "Ticker": "{{ticker}}",	
+    "Symbol": "{{ticker}}",
+    "Time": "{{time}}",	
+    "Open": "{{open}}",	
+    "High": "{{high}}",	
+    "Low": "{{low}}",	
+    "Close": "{{close}}",	
+    "Volume": "{{volume}}",	
+    "Interval": "{{interval}}",	
+    "Bias": "BUY",
+    "Price": "{{close}}",
+    "TotalQuantity": 10,
+    "Maxcash": 500,
+    "SecType": "STK",
+    "DataType": "STK",
+    "Currency": "USD",
+    "Tif": "GTC",
+    "Fee": 2.5,
+    "EmaShort": "{{plot_0}}",
+    "EmaMid": "{{plot_1}}",
+    "EmaLong": "{{plot_2}}",
+    "ATR": "{{plot_3}}",
+    "Description": "BUY ALERT"
+}
+
+
+SELL
+{
+    "Passphrase": "Obinna@20009",	
+    "Account": "DU4960545",
+    "Timenow": "{{timenow}}",	
+    "Exchange": "SMART",	
+    "Ticker": "{{ticker}}",	
+    "Symbol": "{{ticker}}",
+    "Time": "{{time}}",	
+    "Open": "{{open}}",	
+    "High": "{{high}}",	
+    "Low": "{{low}}",	
+    "Close": "{{close}}",	
+    "Volume": "{{volume}}",	
+    "Interval": "{{interval}}",	
+    "Bias": "SELL",
+    "Price": "{{close}}",
+    "TotalQuantity": 10,
+    "Maxcash": 500,
+    "SecType": "STK",
+    "DataType": "STK",
+    "Currency": "USD",
+    "Tif": "GTC",
+    "Fee": 2.5,
+    "EmaShort": "{{plot_0}}",
+    "EmaMid": "{{plot_1}}",
+    "EmaLong": "{{plot_2}}",
+    "ATR": "{{plot_3}}",
+    "Description": "SELL ALERT"
+}
+
+UPDATE
+{
+    "Passphrase": "Obinna@20009",	
+    "Account": "DU4960545",
+    "Timenow": "{{timenow}}",	
+    "Exchange": "SMART",	
+    "Ticker": "{{ticker}}",	
+    "Symbol": "{{ticker}}",
+    "Time": "{{time}}",	
+    "Open": "{{open}}",	
+    "High": "{{high}}",	
+    "Low": "{{low}}",	
+    "Close": "{{close}}",	
+    "Volume": "{{volume}}",	
+    "Interval": "{{interval}}",	
+    "Bias": "BUY",
+    "Price": "{{close}}",
+    "TotalQuantity": 10,
+    "Maxcash": 500,
+    "SecType": "STK",
+    "DataType": "MKTDATA",
+    "Currency": "USD",
+    "Tif": "GTC",
+    "Fee": 2.5,
+    "EmaShort": "{{plot_0}}",
+    "EmaMid": "{{plot_1}}",
+    "EmaLong": "{{plot_2}}",
+    "ATR": "{{plot_3}}",
+    "Description": "ATR UPDATE"
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+--------------- BB-KELTNER --------------------
+{
+    "Passphrase": "Obinna@20009",	
+    "Account": "DU4960545",
+    "Timenow": "{{timenow}}",	
+    "Exchange": "SMART",	
+    "Ticker": "{{ticker}}",	
+    "Symbol": "{{ticker}}",
+    "Time": "{{time}}",	
+    "Open": "{{open}}",	
+    "High": "{{high}}",	
+    "Low": "{{low}}",	
+    "Close": "{{open}}",	
+    "Volume": "{{volume}}",	
+    "Interval": "{{interval}}",	
+    "Bias": "BUY",
+    "Price": "{{open}}",
+    "TotalQuantity": 10,
+    "Maxcash": 500,
+    "SecType": "STK",
+    "DataType": "STK",
+    "Currency": "USD",
+    "Tif": "GTC",
+    "Fee": 2.5,
+    "BbBasis": "{{plot_0}}",
+    "BbUpper": "{{plot_1}}",
+    "BbLower": "{{plot_2}}", 
+    "KcBasis": "{{plot_3}}",  
+    "KcUpper": "{{plot_4}}",
+    "KcLower": "{{plot_5}}",  
+    "ClosePrice": "{{plot_6}}",
+    "Description": "BB-KELTNER BUY"
+}
+
+
+
+STOCK SELL
+
+{
+    "Passphrase": "Obinna@20009",	
+    "Account": "DU4960545",
+    "Timenow": "{{timenow}}",	
+    "Exchange": "SMART",	
+    "Ticker": "{{ticker}}",	
+    "Symbol": "{{ticker}}",
+    "Time": "{{time}}",	
+    "Open": "{{open}}",	
+    "High": "{{high}}",	
+    "Low": "{{low}}",	
+    "Close": "{{open}}",	
+    "Volume": "{{volume}}",	
+    "Interval": "{{interval}}",	
+    "Bias": "SELL",
+    "Price": "{{high}}",
+    "TotalQuantity": 10,
+    "Maxcash": 500,
+    "SecType": "STK",
+    "DataType": "STK",
+    "Currency": "USD",
+    "Tif": "GTC",
+    "Fee": 2.5,
+    "BbBasis": "{{plot_0}}",
+    "BbUpper": "{{plot_1}}",
+    "BbLower": "{{plot_2}}", 
+    "KcBasis": "{{plot_3}}",  
+    "KcUpper": "{{plot_4}}",
+    "KcLower": "{{plot_5}}",  
+    "ClosePrice": "{{plot_6}}",
+    "Description": "BB-KELTNER SELL"
+}
+
+MKTDATA
+
+{
+    "Passphrase": "Obinna@20009",	
+    "Account": "DU4960545",
+    "Timenow": "{{timenow}}",	
+    "Exchange": "SMART",	
+    "Ticker": "{{ticker}}",	
+    "Symbol": "{{ticker}}",
+    "Time": "{{time}}",	
+    "Open": "{{open}}",	
+    "High": "{{high}}",	
+    "Low": "{{low}}",	
+    "Close": "{{open}}",	
+    "Volume": "{{volume}}",	
+    "Interval": "{{interval}}",	
+    "Bias": "BUY",
+    "Price": "{{open}}",
+    "TotalQuantity": 10,
+    "Maxcash": 500,
+    "SecType": "STK",
+    "DataType": "MKTDATA",
+    "Currency": "USD",
+    "Tif": "GTC",
+    "Fee": 2.5,
+    "ATR": "{{plot_0}}",
+    "DiPlus": "{{plot_1}}",
+    "DiMinus": "{{plot_2}}",
+    "ADX": "{{plot_3}}", 
+    "Description": "ADX UPDATE"
+}

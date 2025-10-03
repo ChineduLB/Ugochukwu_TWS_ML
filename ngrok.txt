@@ -1,0 +1,45 @@
+﻿ngrok as a windows service:
+Project: D:\SoftDev\GitHub\UgochukwuCommonLib\NgrokWindowsService\NgrokWindowsService.sln
+
+=== Build Project to create service exe object ===
+===================================================
+1. Install Service
+	1. Navigate to exe location
+	2.  Create the service:
+		==> sc create NgrokForwardingService binPath= "C:\path\to\NgrokWindowsService.exe"
+
+	3. Start the service 
+		==> net start NgrokForwardingService
+
+=== Stop & Uninstall the Service ===
+To stop the service:
+	==> net stop NgrokForwardingService
+
+To uninstall the service:
+	==> sc delete NgrokForwardingService
+
+=== View Logs in Event Viewer ===
+=================================
+🔹 1. Open Windows Event Viewer
+Press Win + R, type eventvwr, and press Enter.
+
+🔹 2. Find Your Logs
+Navigate to Windows Logs → Application
+
+Look for Source: NgrokForwardingService
+
+You will see logs for:
+
+✅ Service Start
+
+✅ ngrok Start
+
+⚠ ngrok Crash (Restarting)
+
+❌ Error Logs
+
+
+=== Step 4: Monitor ngrok Logs ===
+====================================
+If needed, you can also monitor ngrok's output:
+ngrok http --region=us --hostname="chinedu.okoli.ngrok.io" --host-header="localhost:44886" 44886 --log=stdout

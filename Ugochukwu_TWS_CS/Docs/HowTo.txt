@@ -1,0 +1,6 @@
+Switch From Live to Paper Trading							
+1.  Launch Live Trading IBKR App							
+2.  change in D:\SoftDev\IBKR\Ugochukwu_TWS_CS\Ugochukwu_TWS_CS\ibkr\IbkrApi.cs							
+      Line 45 from Paper to Live							
+
+ 

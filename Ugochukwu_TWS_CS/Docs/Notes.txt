@@ -1,0 +1,15 @@
+﻿CVNA is running on 15min time frame, 200/50 EMA.
+FTCH, AMC, RIG, MARA AND FCEL Running on 5min time frame
+NIO, RIOT AND ARDX running on 1min time fram
+
+SUSPENDED LIQUIDATION ON MARKET CLOSE FOR NOW
+	Class:  D:\SoftDev\IBKR\Ugochukwu_TWS_CS\Ugochukwu_TWS_CS\ibkr\UgoChukwuStartupHandler.cs
+	Method:  OnStart()
+
+
+Relative Strength Index (RSI): Relative Strength Index or RSI is an indicator used in technical analysis 
+that helps understand the overbought and oversold levels. 
+Typically, it ranges from 0 to 100. However, 
+if it oscillates between 40 to 60, it indicates a sideways market
+Above 70 == over bought --> Sell Here
+Below 30 == over sold	--> Buy Here

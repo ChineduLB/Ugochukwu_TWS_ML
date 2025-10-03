@@ -1,0 +1,53 @@
+Test Project:
+	D:\SoftDev\Coinbase\TestCoinbaseDynamicSubscription\TestCoinbaseDynamicSubscription\TestCoinbaseDynamicSubscription.csproj
+
+? Long Entry Signals
+=============================
+These suggest bullish conditions where you consider entering a long (buy) position:
+
+IsLowerVWAPBounceLong
+? Price bounces off lower VWAP band — classic long entry.
+
+IsConfirmedUpperVWAPBreakout
+? Price breaks above upper VWAP band with confirmation — breakout long.
+
+IsVWAPLowerBandReclaim
+? Price dipped below lower band and reclaimed — bullish recovery.
+
+IsUpperVWAPContinuationBounceLong
+? After initial breakout above upper VWAP, price pulls back and bounces — continuation long.
+
+IsVWAPReclaimAfterBreakdown
+? VWAP was lost, now reclaimed from below — reversal long.
+
+IsUpperVWAPRejectionTrapLong
+? Price rejects upper band but traps shorts and reverses — bear trap, go long.
+
+IsLowerVWAPBearTrapShort
+? Price breaks below lower VWAP, traps shorts, and reverses up — long entry, despite "Short" in name.
+
+IsRetraceToVWAPFromBelow
+? Price retraced up to VWAP from below, possibly looking for VWAP reclaim — long if it breaks through.
+
+
+? Short Entry Signals
+================================
+These suggest bearish conditions where you consider entering a short (sell) position:
+
+IsUpperVWAPBounceShort
+? Price bounces off upper VWAP band downwards — short entry.
+
+IsConfirmedLowerVWAPBreakdown
+? Price breaks below lower VWAP band with confirmation — breakdown short.
+
+IsVWAPUpperBandRejection
+? Price tests upper band and gets rejected — short entry.
+
+IsLowerVWAPContinuationRejectionShort
+? Already below lower VWAP, and continues rejecting — continuation short.
+
+IsVWAPRejectionAfterBreakout
+? False breakout above VWAP, now rejecting — reversal short.
+
+IsRetraceToVWAPFromAbove
+? Price retraces down to VWAP from above — short if VWAP is lost.

@@ -1,0 +1,7 @@
+1. Place Trailing Stop order:
+	D:\SoftDev\IBKR\Ugochukwu_TWS_CS\Ugochukwu_TWS_CS\ibkr\TradingBot.cs
+	==> PlaceTrailStopOrder()
+	
+2. Modify Stop Loss:
+	D:\SoftDev\IBKR\Ugochukwu_TWS_CS\Ugochukwu_TWS_CS\ibkr\TradingBot.cs
+	==> ModifyOrder()

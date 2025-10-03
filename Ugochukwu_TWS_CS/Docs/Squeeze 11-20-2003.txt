@@ -1,0 +1,13 @@
+$5,757.40
+ABT is coming out the squeeze, Price 99.5500030517578, Bias = Long
+BKR is coming out the squeeze, Price 33.709999084472656, Bias = None
+CMI is coming out the squeeze, Price 225.5, Bias = None
+DE is coming out the squeeze, Price 384.1499938964844, Bias = None
+DUK is coming out the squeeze, Price 90.01000213623047, Bias = None
+ED is coming out the squeeze, Price 91.36000061035156, Bias = None
+EIX is coming out the squeeze, Price 65.93000030517578, Bias = None
+IEX is coming out the squeeze, Price 198.00999450683597, Bias = None
+MCK is coming out the squeeze, Price 450.2000122070313, Bias = None
+NCLH is coming out the squeeze, Price 14.93000030517578, Bias = Long
+NI is coming out the squeeze, Price 26.07999992370605, Bias = None
+ZBRA is coming out the squeeze, Price 218.0200042724609, Bias = None

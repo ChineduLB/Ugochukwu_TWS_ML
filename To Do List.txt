@@ -1,0 +1,27 @@
+@ 4pm:
+	Change All Open Orders to Limit Orders
+
+@ 7.45pm
+	Cancel All Open Orders
+
+Change to Use new PNL from IBKR for Take Profit and stop loss
+
+Take Profit: 
+	Long Above Vwap
+		TakeProfitPctg ==> (UpperVwap - EntryPrice) / EntryPrice
+
+	Long below VWAP
+		TakeProfitPctg ==> (UpperVwap - EntryPrice) / EntryPrice
+
+
+Take Profit Scenario  -- Long Position
+symbol: APLD, entryPrice: 9.43, currentPrice: 9.365
+currentProfiPctg = currprice - entryprice / entryprice ==> 0.0074786 ==> .7%
+PriceDiff == currprice - entryprice = .07
+ProfitValue = .07 * positionQty(211) = 14.77
+
+=== Trail or Exit dtermination
+if still profitable @ half of currentProfiPctg i.e. 0.3% 
+	trail by half of currentProfiPctg
+else 
+	submit limitOrder to exit

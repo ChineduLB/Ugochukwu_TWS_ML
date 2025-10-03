@@ -1,0 +1,15 @@
+Buy
+
+
+{
+   "bid": "{{bid}}",
+   "ask": "{{ask}}",
+   "open": "{{open}}",
+   "high": "{{high}}",
+   "low": "{{low}}",
+   "close": "{{close}}",
+   "description": "BURU Crossing 0.4398"
+}
+
+Stop Price  == Price we want to buy 
+Limit Price == Max Price at wich we want to buy

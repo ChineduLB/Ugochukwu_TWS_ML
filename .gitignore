@@ -1,0 +1,10 @@
+﻿bin/
+obj/
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.DotSettings.user
+TestResults/
+ml_artifacts/

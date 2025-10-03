@@ -1,0 +1,758 @@
+2025-09-06 07:57:57,936 INFO Ugochukwu_TWS_CS.ibkr.L2MktDepth.MarketDataIdGen - Created L2 Dept ReqId: 2003651 for QBTS 
+2025-09-06 07:57:57,944 INFO Ugochukwu_TWS_CS.ibkr.L2MktDepth.MarketDataIdGen - Created L2 Dept ReqId: 2003652 for QUBT 
+2025-09-06 07:57:57,945 INFO Ugochukwu_TWS_CS.ibkr.L2MktDepth.MarketDataIdGen - Created L2 Dept ReqId: 2003653 for RGTI 
+2025-09-06 07:57:57,953 INFO Ugochukwu_TWS_CS.ibkr.L2MktDepth.MarketDataIdGen - Created L2 Dept ReqId: 2003654 for MARA 
+2025-09-06 07:57:57,960 INFO Ugochukwu_TWS_CS.ibkr.L2MktDepth.MarketDataIdGen - Created L2 Dept ReqId: 2003655 for RIOT 
+2025-09-06 07:57:57,966 INFO Ugochukwu_TWS_CS.ibkr.L2MktDepth.MarketDataIdGen - Created L2 Dept ReqId: 2003656 for CLF 
+2025-09-06 07:57:57,972 INFO Ugochukwu_TWS_CS.ibkr.L2MktDepth.MarketDataIdGen - Created L2 Dept ReqId: 2003657 for BBAI 
+2025-09-06 07:57:57,978 INFO Ugochukwu_TWS_CS.ibkr.L2MktDepth.MarketDataIdGen - Created L2 Dept ReqId: 2003658 for APLD 
+2025-09-06 07:57:58,446 INFO Ugochukwu_TWS_CS.ibkr.L2MktDepth.MarketDataIdGen - Created L2 Dept ReqId: 2003659 for QBTS 
+2025-09-06 07:57:58,446 INFO Ugochukwu_TWS_CS.ibkr.L2MktDepth.MarketDataIdGen - Created L2 Dept ReqId: 2003660 for QUBT 
+2025-09-06 07:57:58,447 INFO Ugochukwu_TWS_CS.ibkr.L2MktDepth.MarketDataIdGen - Created L2 Dept ReqId: 2003661 for RGTI 
+2025-09-06 07:57:58,452 INFO Ugochukwu_TWS_CS.ibkr.L2MktDepth.MarketDataIdGen - Created L2 Dept ReqId: 2003662 for MARA 
+2025-09-06 07:57:58,457 INFO Ugochukwu_TWS_CS.ibkr.L2MktDepth.MarketDataIdGen - Created L2 Dept ReqId: 2003663 for RIOT 
+2025-09-06 07:57:58,463 INFO Ugochukwu_TWS_CS.ibkr.L2MktDepth.MarketDataIdGen - Created L2 Dept ReqId: 2003664 for CLF 
+2025-09-06 07:57:58,468 INFO Ugochukwu_TWS_CS.ibkr.L2MktDepth.MarketDataIdGen - Created L2 Dept ReqId: 2003665 for BBAI 
+2025-09-06 07:57:58,473 INFO Ugochukwu_TWS_CS.ibkr.L2MktDepth.MarketDataIdGen - Created L2 Dept ReqId: 2003666 for APLD 
+2025-09-06 07:57:58,532 INFO Ugochukwu_TWS_CS.ibkr.IbkrService - Start Connection to IBKR to Complete !!!
+2025-09-06 07:57:58,566 INFO Ugochukwu_TWS_CS.ibkr.IbkrService - Connected to IBKR PAPER Trading Account
+2025-09-06 07:57:58,600 INFO Ugochukwu_TWS_CS.ibkr.OrderIdProvider - Next Id to Use: 38410
+2025-09-06 07:57:58,609 INFO Ugochukwu_TWS_CS.ibkr.IbkrService - OpenOrder. PermID: 403008709, ClientId: 0, OrderId: 38397, Account: DU4960545, Symbol: QUBT, SecType: STK , Exchange: SMART, Action: BUY, OrderType: TRAIL, TotalQty: 200, CashQty: 0, LmtPrice: 0, AuxPrice: 1.7976931348623157E+308, Status: PreSubmitted
+2025-09-06 07:57:58,613 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Start Handle Open Order Acknowledgement for OrderId: 38397, PermId: 403008709, Symbol: QUBT, TempOrdersCount: 0, _submittedOrdersCount: 0
+2025-09-06 07:57:58,614 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Could not Find Temp OrderId: 38397 in _tempOrders:
+2025-09-06 07:57:58,615 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Complete Handle Open Order Acknowledgement for OrderId: 38397,  PermId: 403008709, Symbol: QUBT, TempOrdersCount: 0, _submittedOrdersCount: 1
+2025-09-06 07:57:58,616 INFO Ugochukwu_TWS_CS.ibkr.IbkrService - Complete OpenOrder. Symbol: QUBT, Status: PreSubmitted, PermID: 403008709, OrderId: 38397, Action: DU4960545, OrderType: TRAIL 
+2025-09-06 07:57:58,616 INFO Ugochukwu_TWS_CS.ibkr.IbkrService - OrderStatus. Id: 38397, Status: PreSubmitted, Filled: 0, Remaining: 200, AvgFillPrice: 0, PermId: 403008709, ParentId: 0, LastFillPrice: 0, ClientId: 0, WhyHeld: trigger, MktCapPrice: 0
+2025-09-06 07:57:58,617 INFO Ugochukwu_TWS_CS.ibkr.IbkrService - Connection to IBKR to Complete !!!
+2025-09-06 07:57:58,621 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Start UpdateOrderStatus for OrderId: 38397, PermId: 403008709, Status: PreSubmitted, 
+Account = 
+Ticker = 
+SecType = STK
+OrderType = 
+Account = 
+Status = PreSubmitted
+Action = 
+TotalQty = 0
+LmtPrice = 0
+ParentEntryPrice = 0
+AuxPrice = 0
+TrailStopPrice = 0
+TrailPercentage = 0
+ParentOrderId: 0
+OrderId = 38397
+ClientId = 0
+CashQyt = 0
+Exchange = SMART
+Currency = USD
+ActiveStartTime = 
+ActiveStopTime = 
+GoodTillDate = 
+ 
+2025-09-06 07:57:58,621 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Could not Find Temp OrderId: 38397 in _tempOrders:
+2025-09-06 07:57:58,622 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Complete UpdateOrderStatus for OrderId: 38397, PermId: 403008709. Status: PreSubmitted
+Account = DU4960545
+Ticker = QUBT
+SecType = STK
+OrderType = TRAIL
+Account = DU4960545
+Status = PreSubmitted
+Action = BUY
+TotalQty = 200
+LmtPrice = 0
+ParentEntryPrice = 0
+AuxPrice = 1.7976931348623157E+308
+TrailStopPrice = 15.28
+TrailPercentage = 1.24
+ParentOrderId: 0
+OrderId = 38397
+ClientId = 0
+CashQyt = 0
+Exchange = SMART
+Currency = USD
+ActiveStartTime = 
+ActiveStopTime = 
+GoodTillDate = 
+ 
+2025-09-06 07:57:58,622 INFO Ugochukwu_TWS_CS.ibkr.IbkrService - OpenOrder. PermID: 403008711, ClientId: 0, OrderId: 38399, Account: DU4960545, Symbol: QBTS, SecType: STK , Exchange: SMART, Action: SELL, OrderType: TRAIL, TotalQty: 200, CashQty: 0, LmtPrice: 0, AuxPrice: 1.7976931348623157E+308, Status: PreSubmitted
+2025-09-06 07:57:58,622 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Start Handle Open Order Acknowledgement for OrderId: 38399, PermId: 403008711, Symbol: QBTS, TempOrdersCount: 0, _submittedOrdersCount: 1
+2025-09-06 07:57:58,622 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Could not Find Temp OrderId: 38399 in _tempOrders:
+2025-09-06 07:57:58,622 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Complete Handle Open Order Acknowledgement for OrderId: 38399,  PermId: 403008711, Symbol: QBTS, TempOrdersCount: 0, _submittedOrdersCount: 2
+2025-09-06 07:57:58,622 INFO Ugochukwu_TWS_CS.ibkr.IbkrService - Complete OpenOrder. Symbol: QBTS, Status: PreSubmitted, PermID: 403008711, OrderId: 38399, Action: DU4960545, OrderType: TRAIL 
+2025-09-06 07:57:58,623 INFO Ugochukwu_TWS_CS.ibkr.IbkrService - OrderStatus. Id: 38399, Status: PreSubmitted, Filled: 0, Remaining: 200, AvgFillPrice: 0, PermId: 403008711, ParentId: 0, LastFillPrice: 0, ClientId: 0, WhyHeld: trigger, MktCapPrice: 0
+2025-09-06 07:57:58,623 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Start UpdateOrderStatus for OrderId: 38399, PermId: 403008711, Status: PreSubmitted, 
+Account = 
+Ticker = 
+SecType = STK
+OrderType = 
+Account = 
+Status = PreSubmitted
+Action = 
+TotalQty = 0
+LmtPrice = 0
+ParentEntryPrice = 0
+AuxPrice = 0
+TrailStopPrice = 0
+TrailPercentage = 0
+ParentOrderId: 0
+OrderId = 38399
+ClientId = 0
+CashQyt = 0
+Exchange = SMART
+Currency = USD
+ActiveStartTime = 
+ActiveStopTime = 
+GoodTillDate = 
+ 
+2025-09-06 07:57:58,623 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Could not Find Temp OrderId: 38399 in _tempOrders:
+2025-09-06 07:57:58,623 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Complete UpdateOrderStatus for OrderId: 38399, PermId: 403008711. Status: PreSubmitted
+Account = DU4960545
+Ticker = QBTS
+SecType = STK
+OrderType = TRAIL
+Account = DU4960545
+Status = PreSubmitted
+Action = SELL
+TotalQty = 200
+LmtPrice = 0
+ParentEntryPrice = 0
+AuxPrice = 1.7976931348623157E+308
+TrailStopPrice = 15.2
+TrailPercentage = 1.24
+ParentOrderId: 0
+OrderId = 38399
+ClientId = 0
+CashQyt = 0
+Exchange = SMART
+Currency = USD
+ActiveStartTime = 
+ActiveStopTime = 
+GoodTillDate = 
+ 
+2025-09-06 07:57:58,623 INFO Ugochukwu_TWS_CS.ibkr.IbkrService - OpenOrder. PermID: 403008707, ClientId: 0, OrderId: 38395, Account: DU4960545, Symbol: RGTI, SecType: STK , Exchange: SMART, Action: BUY, OrderType: TRAIL, TotalQty: 200, CashQty: 0, LmtPrice: 0, AuxPrice: 1.7976931348623157E+308, Status: PreSubmitted
+2025-09-06 07:57:58,623 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Start Handle Open Order Acknowledgement for OrderId: 38395, PermId: 403008707, Symbol: RGTI, TempOrdersCount: 0, _submittedOrdersCount: 2
+2025-09-06 07:57:58,623 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Could not Find Temp OrderId: 38395 in _tempOrders:
+2025-09-06 07:57:58,623 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Complete Handle Open Order Acknowledgement for OrderId: 38395,  PermId: 403008707, Symbol: RGTI, TempOrdersCount: 0, _submittedOrdersCount: 3
+2025-09-06 07:57:58,623 INFO Ugochukwu_TWS_CS.ibkr.IbkrService - Complete OpenOrder. Symbol: RGTI, Status: PreSubmitted, PermID: 403008707, OrderId: 38395, Action: DU4960545, OrderType: TRAIL 
+2025-09-06 07:57:58,623 INFO Ugochukwu_TWS_CS.ibkr.IbkrService - OrderStatus. Id: 38395, Status: PreSubmitted, Filled: 0, Remaining: 200, AvgFillPrice: 0, PermId: 403008707, ParentId: 0, LastFillPrice: 0, ClientId: 0, WhyHeld: trigger, MktCapPrice: 0
+2025-09-06 07:57:58,623 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Start UpdateOrderStatus for OrderId: 38395, PermId: 403008707, Status: PreSubmitted, 
+Account = 
+Ticker = 
+SecType = STK
+OrderType = 
+Account = 
+Status = PreSubmitted
+Action = 
+TotalQty = 0
+LmtPrice = 0
+ParentEntryPrice = 0
+AuxPrice = 0
+TrailStopPrice = 0
+TrailPercentage = 0
+ParentOrderId: 0
+OrderId = 38395
+ClientId = 0
+CashQyt = 0
+Exchange = SMART
+Currency = USD
+ActiveStartTime = 
+ActiveStopTime = 
+GoodTillDate = 
+ 
+2025-09-06 07:57:58,623 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Could not Find Temp OrderId: 38395 in _tempOrders:
+2025-09-06 07:57:58,623 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Complete UpdateOrderStatus for OrderId: 38395, PermId: 403008707. Status: PreSubmitted
+Account = DU4960545
+Ticker = RGTI
+SecType = STK
+OrderType = TRAIL
+Account = DU4960545
+Status = PreSubmitted
+Action = BUY
+TotalQty = 200
+LmtPrice = 0
+ParentEntryPrice = 0
+AuxPrice = 1.7976931348623157E+308
+TrailStopPrice = 15.19
+TrailPercentage = 1.24
+ParentOrderId: 0
+OrderId = 38395
+ClientId = 0
+CashQyt = 0
+Exchange = SMART
+Currency = USD
+ActiveStartTime = 
+ActiveStopTime = 
+GoodTillDate = 
+ 
+openOrderEnd
+Account list: DU4960545
+2025-09-06 07:57:58,624 INFO Ugochukwu_TWS_CS.ibkr.IbkrService - Next Valid Id: 38400
+id: -1, id: 1757159878084, id: 2104, id: Market data farm connection is OK:uscrypto, id: 
+2025-09-06 07:57:58,626 ERROR Ugochukwu_TWS_CS.ibkr.IbkrService - id: -1, id: 1757159878084, id: 2104, id: Market data farm connection is OK:uscrypto, id: 
+id: -1, id: 1757159878084, id: 2104, id: Market data farm connection is OK:usfarm.nj, id: 
+2025-09-06 07:57:58,626 ERROR Ugochukwu_TWS_CS.ibkr.IbkrService - id: -1, id: 1757159878084, id: 2104, id: Market data farm connection is OK:usfarm.nj, id: 
+id: -1, id: 1757159878084, id: 2104, id: Market data farm connection is OK:usopt.nj, id: 
+2025-09-06 07:57:58,626 ERROR Ugochukwu_TWS_CS.ibkr.IbkrService - id: -1, id: 1757159878084, id: 2104, id: Market data farm connection is OK:usopt.nj, id: 
+id: -1, id: 1757159878084, id: 2104, id: Market data farm connection is OK:cashfarm, id: 
+2025-09-06 07:57:58,626 ERROR Ugochukwu_TWS_CS.ibkr.IbkrService - id: -1, id: 1757159878084, id: 2104, id: Market data farm connection is OK:cashfarm, id: 
+id: -1, id: 1757159878084, id: 2104, id: Market data farm connection is OK:usfarm, id: 
+2025-09-06 07:57:58,626 ERROR Ugochukwu_TWS_CS.ibkr.IbkrService - id: -1, id: 1757159878084, id: 2104, id: Market data farm connection is OK:usfarm, id: 
+id: -1, id: 1757159878084, id: 2106, id: HMDS data farm connection is OK:ushmds, id: 
+2025-09-06 07:57:58,627 ERROR Ugochukwu_TWS_CS.ibkr.IbkrService - id: -1, id: 1757159878084, id: 2106, id: HMDS data farm connection is OK:ushmds, id: 
+id: -1, id: 1757159878084, id: 2158, id: Sec-def data farm connection is OK:secdefil, id: 
+2025-09-06 07:57:58,627 ERROR Ugochukwu_TWS_CS.ibkr.IbkrService - id: -1, id: 1757159878084, id: 2158, id: Sec-def data farm connection is OK:secdefil, id: 
+2025-09-06 07:57:58,627 INFO Ugochukwu_TWS_CS.ibkr.IbkrService - PositionUpdate: Account: DU4960545 - Symbol: BBAI, SecType: STK, Currency: USD, Quantity: 0, Avg cost: 0
+2025-09-06 07:57:58,628 INFO Ugochukwu_TWS_CS.IbkrData.PositionStore - Start Set Position from Broker for: BBAI, Quantity: 0, EntryPrice: 0
+2025-09-06 07:57:58,628 INFO Ugochukwu_TWS_CS.IbkrData.PositionStore - Position Size for BBAI == 0. Removing from Existing Positions
+2025-09-06 07:57:58,628 INFO Ugochukwu_TWS_CS.ibkr.IbkrService - PositionUpdate: Account: DU4960545 - Symbol: QBTS, SecType: STK, Currency: USD, Quantity: 200, Avg cost: 15.405022
+2025-09-06 07:57:58,628 INFO Ugochukwu_TWS_CS.IbkrData.PositionStore - Start Set Position from Broker for: QBTS, Quantity: 200, EntryPrice: 15.405022
+2025-09-06 07:57:58,629 INFO Ugochukwu_TWS_CS.ibkr.IbkrService - PositionUpdate: Account: DU4960545 - Symbol: QUBT, SecType: STK, Currency: USD, Quantity: -200, Avg cost: 15.184812
+2025-09-06 07:57:58,629 INFO Ugochukwu_TWS_CS.IbkrData.PositionStore - Start Set Position from Broker for: QUBT, Quantity: -200, EntryPrice: 15.184812
+2025-09-06 07:57:58,629 INFO Ugochukwu_TWS_CS.ibkr.IbkrService - PositionUpdate: Account: DU4960545 - Symbol: RGTI, SecType: STK, Currency: USD, Quantity: -200, Avg cost: 15.004812
+2025-09-06 07:57:58,629 INFO Ugochukwu_TWS_CS.IbkrData.PositionStore - Start Set Position from Broker for: RGTI, Quantity: -200, EntryPrice: 15.004812
+2025-09-06 07:57:58,629 INFO Ugochukwu_TWS_CS.ibkr.IbkrService - PositionUpdate: Account: DU4960545 - Symbol: RIOT, SecType: STK, Currency: USD, Quantity: 0, Avg cost: 0
+2025-09-06 07:57:58,629 INFO Ugochukwu_TWS_CS.IbkrData.PositionStore - Start Set Position from Broker for: RIOT, Quantity: 0, EntryPrice: 0
+2025-09-06 07:57:58,629 INFO Ugochukwu_TWS_CS.IbkrData.PositionStore - Position Size for RIOT == 0. Removing from Existing Positions
+2025-09-06 07:57:58,629 INFO Ugochukwu_TWS_CS.IbkrData.PositionStore - Start OnPositionsEnd 
+2025-09-06 07:57:58,629 INFO Ugochukwu_TWS_CS.IbkrData.PositionStore - All Positions after Exchange
+2025-09-06 07:57:58,630 INFO Ugochukwu_TWS_CS.IbkrData.PositionStore - Start ValidateLocalPositions
+2025-09-06 07:57:58,630 INFO Ugochukwu_TWS_CS.IbkrData.PositionStore - Complete Validate Local Positions
+2025-09-06 07:57:58,630 INFO Ugochukwu_TWS_CS.IbkrData.PositionStore - Start Log all Positions and Validate OnPositionsEnd 
+2025-09-06 07:57:58,630 INFO Ugochukwu_TWS_CS.IbkrData.PositionStore - Start OnPositionsEnd 
+2025-09-06 07:57:58,640 INFO Ugochukwu_TWS_CS.BackTest.SignalDbWriter - SignalDbWriter started. Cap=3000, Batch=200, FlushMs=500, DropOnFull=False
+UpdateAccountValue. Key: AccountCode, Value: DU4960545, Currency: , AccountName: DU4960545
+UpdateAccountValue. Key: AccountOrGroup, Value: DU4960545, Currency: BASE, AccountName: DU4960545
+UpdateAccountValue. Key: AccountOrGroup, Value: DU4960545, Currency: CAD, AccountName: DU4960545
+UpdateAccountValue. Key: AccountOrGroup, Value: DU4960545, Currency: EUR, AccountName: DU4960545
+UpdateAccountValue. Key: AccountOrGroup, Value: DU4960545, Currency: GBP, AccountName: DU4960545
+UpdateAccountValue. Key: AccountOrGroup, Value: DU4960545, Currency: JPY, AccountName: DU4960545
+UpdateAccountValue. Key: AccountOrGroup, Value: DU4960545, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: AccountReady, Value: true, Currency: , AccountName: DU4960545
+UpdateAccountValue. Key: AccountType, Value: INDIVIDUAL, Currency: , AccountName: DU4960545
+UpdateAccountValue. Key: AccruedCash, Value: 491.81, Currency: BASE, AccountName: DU4960545
+UpdateAccountValue. Key: AccruedCash, Value: 0.00, Currency: CAD, AccountName: DU4960545
+UpdateAccountValue. Key: AccruedCash, Value: 0.00, Currency: EUR, AccountName: DU4960545
+UpdateAccountValue. Key: AccruedCash, Value: 0.00, Currency: GBP, AccountName: DU4960545
+UpdateAccountValue. Key: AccruedCash, Value: 0.00, Currency: JPY, AccountName: DU4960545
+UpdateAccountValue. Key: AccruedCash, Value: 491.81, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: AccruedCash-C, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: AccruedCash-P, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: AccruedCash-S, Value: 491.81, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: AccruedDividend, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: AccruedDividend-C, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: AccruedDividend-P, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: AccruedDividend-S, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: AvailableFunds, Value: 1159228.68, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: AvailableFunds-C, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: AvailableFunds-P, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: AvailableFunds-S, Value: 1159228.68, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: Billable, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: Billable-C, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: Billable-P, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: Billable-S, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: BuyingPower, Value: 4636914.73, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: CashBalance, Value: 1169118.1046, Currency: BASE, AccountName: DU4960545
+UpdateAccountValue. Key: CashBalance, Value: -5105.43, Currency: CAD, AccountName: DU4960545
+UpdateAccountValue. Key: CashBalance, Value: -11.71, Currency: EUR, AccountName: DU4960545
+UpdateAccountValue. Key: CashBalance, Value: -13.69, Currency: GBP, AccountName: DU4960545
+UpdateAccountValue. Key: CashBalance, Value: 89445.08, Currency: JPY, AccountName: DU4960545
+UpdateAccountValue. Key: CashBalance, Value: 1172235.48, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: ColumnPrio-C, Value: 2, Currency: , AccountName: DU4960545
+UpdateAccountValue. Key: ColumnPrio-P, Value: 5, Currency: , AccountName: DU4960545
+UpdateAccountValue. Key: ColumnPrio-S, Value: 1, Currency: , AccountName: DU4960545
+UpdateAccountValue. Key: CorporateBondValue, Value: 0.00, Currency: BASE, AccountName: DU4960545
+UpdateAccountValue. Key: CorporateBondValue, Value: 0.00, Currency: CAD, AccountName: DU4960545
+UpdateAccountValue. Key: CorporateBondValue, Value: 0.00, Currency: EUR, AccountName: DU4960545
+UpdateAccountValue. Key: CorporateBondValue, Value: 0.00, Currency: GBP, AccountName: DU4960545
+UpdateAccountValue. Key: CorporateBondValue, Value: 0.00, Currency: JPY, AccountName: DU4960545
+UpdateAccountValue. Key: CorporateBondValue, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: Cryptocurrency, Value: 0.00, Currency: BASE, AccountName: DU4960545
+UpdateAccountValue. Key: Cryptocurrency, Value: 0.00, Currency: CAD, AccountName: DU4960545
+UpdateAccountValue. Key: Cryptocurrency, Value: 0.00, Currency: EUR, AccountName: DU4960545
+UpdateAccountValue. Key: Cryptocurrency, Value: 0.00, Currency: GBP, AccountName: DU4960545
+UpdateAccountValue. Key: Cryptocurrency, Value: 0.00, Currency: JPY, AccountName: DU4960545
+UpdateAccountValue. Key: Cryptocurrency, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: Currency, Value: BASE, Currency: BASE, AccountName: DU4960545
+UpdateAccountValue. Key: Currency, Value: CAD, Currency: CAD, AccountName: DU4960545
+UpdateAccountValue. Key: Currency, Value: EUR, Currency: EUR, AccountName: DU4960545
+UpdateAccountValue. Key: Currency, Value: GBP, Currency: GBP, AccountName: DU4960545
+UpdateAccountValue. Key: Currency, Value: JPY, Currency: JPY, AccountName: DU4960545
+UpdateAccountValue. Key: Currency, Value: USD, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: Cushion, Value: 0.995667, Currency: , AccountName: DU4960545
+UpdateAccountValue. Key: DayTradesRemaining, Value: -1, Currency: , AccountName: DU4960545
+UpdateAccountValue. Key: DayTradesRemainingT+1, Value: -1, Currency: , AccountName: DU4960545
+UpdateAccountValue. Key: DayTradesRemainingT+2, Value: -1, Currency: , AccountName: DU4960545
+UpdateAccountValue. Key: DayTradesRemainingT+3, Value: -1, Currency: , AccountName: DU4960545
+UpdateAccountValue. Key: DayTradesRemainingT+4, Value: -1, Currency: , AccountName: DU4960545
+UpdateAccountValue. Key: DayTradingStatus-S, Value: 20250905:20240213:true:1166142.10::false, Currency: , AccountName: DU4960545
+UpdateAccountValue. Key: EquityWithLoanValue, Value: 1166142.10, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: EquityWithLoanValue-C, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: EquityWithLoanValue-P, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: EquityWithLoanValue-S, Value: 1166142.10, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: ExcessLiquidity, Value: 1161579.11, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: ExcessLiquidity-C, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: ExcessLiquidity-P, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: ExcessLiquidity-S, Value: 1161579.11, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: ExchangeRate, Value: 1.00, Currency: BASE, AccountName: DU4960545
+UpdateAccountValue. Key: ExchangeRate, Value: 0.7231442, Currency: CAD, AccountName: DU4960545
+UpdateAccountValue. Key: ExchangeRate, Value: 1.17184, Currency: EUR, AccountName: DU4960545
+UpdateAccountValue. Key: ExchangeRate, Value: 1.35086, Currency: GBP, AccountName: DU4960545
+UpdateAccountValue. Key: ExchangeRate, Value: 0.0067841, Currency: JPY, AccountName: DU4960545
+UpdateAccountValue. Key: ExchangeRate, Value: 1.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: FullAvailableFunds, Value: 1159228.68, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: FullAvailableFunds-C, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: FullAvailableFunds-P, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: FullAvailableFunds-S, Value: 1159228.68, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: FullExcessLiquidity, Value: 1161579.11, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: FullExcessLiquidity-C, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: FullExcessLiquidity-P, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: FullExcessLiquidity-S, Value: 1161579.11, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: FullInitMarginReq, Value: 6913.42, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: FullInitMarginReq-C, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: FullInitMarginReq-P, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: FullInitMarginReq-S, Value: 6913.42, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: FullMaintMarginReq, Value: 4562.99, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: FullMaintMarginReq-C, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: FullMaintMarginReq-P, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: FullMaintMarginReq-S, Value: 4562.99, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: FundValue, Value: 0.00, Currency: BASE, AccountName: DU4960545
+UpdateAccountValue. Key: FundValue, Value: 0.00, Currency: CAD, AccountName: DU4960545
+UpdateAccountValue. Key: FundValue, Value: 0.00, Currency: EUR, AccountName: DU4960545
+UpdateAccountValue. Key: FundValue, Value: 0.00, Currency: GBP, AccountName: DU4960545
+UpdateAccountValue. Key: FundValue, Value: 0.00, Currency: JPY, AccountName: DU4960545
+UpdateAccountValue. Key: FundValue, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: FutureOptionValue, Value: 0.00, Currency: BASE, AccountName: DU4960545
+UpdateAccountValue. Key: FutureOptionValue, Value: 0.00, Currency: CAD, AccountName: DU4960545
+UpdateAccountValue. Key: FutureOptionValue, Value: 0.00, Currency: EUR, AccountName: DU4960545
+UpdateAccountValue. Key: FutureOptionValue, Value: 0.00, Currency: GBP, AccountName: DU4960545
+UpdateAccountValue. Key: FutureOptionValue, Value: 0.00, Currency: JPY, AccountName: DU4960545
+UpdateAccountValue. Key: FutureOptionValue, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: FuturesPNL, Value: 0.00, Currency: BASE, AccountName: DU4960545
+UpdateAccountValue. Key: FuturesPNL, Value: 0.00, Currency: CAD, AccountName: DU4960545
+UpdateAccountValue. Key: FuturesPNL, Value: 0.00, Currency: EUR, AccountName: DU4960545
+UpdateAccountValue. Key: FuturesPNL, Value: 0.00, Currency: GBP, AccountName: DU4960545
+UpdateAccountValue. Key: FuturesPNL, Value: 0.00, Currency: JPY, AccountName: DU4960545
+UpdateAccountValue. Key: FuturesPNL, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: FxCashBalance, Value: 0.00, Currency: BASE, AccountName: DU4960545
+UpdateAccountValue. Key: FxCashBalance, Value: 0.00, Currency: CAD, AccountName: DU4960545
+UpdateAccountValue. Key: FxCashBalance, Value: 0.00, Currency: EUR, AccountName: DU4960545
+UpdateAccountValue. Key: FxCashBalance, Value: 0.00, Currency: GBP, AccountName: DU4960545
+UpdateAccountValue. Key: FxCashBalance, Value: 0.00, Currency: JPY, AccountName: DU4960545
+UpdateAccountValue. Key: FxCashBalance, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: GrossPositionValue, Value: 9100.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: GrossPositionValue-S, Value: 9100.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: Guarantee, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: Guarantee-C, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: Guarantee-P, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: Guarantee-S, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: IncentiveCoupons, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: IncentiveCoupons-C, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: IncentiveCoupons-P, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: IncentiveCoupons-S, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: IndianStockHaircut, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: IndianStockHaircut-C, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: IndianStockHaircut-P, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: IndianStockHaircut-S, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: InitMarginReq, Value: 6913.42, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: InitMarginReq-C, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: InitMarginReq-P, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: InitMarginReq-S, Value: 6913.42, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: IssuerOptionValue, Value: 0.00, Currency: BASE, AccountName: DU4960545
+UpdateAccountValue. Key: IssuerOptionValue, Value: 0.00, Currency: CAD, AccountName: DU4960545
+UpdateAccountValue. Key: IssuerOptionValue, Value: 0.00, Currency: EUR, AccountName: DU4960545
+UpdateAccountValue. Key: IssuerOptionValue, Value: 0.00, Currency: GBP, AccountName: DU4960545
+UpdateAccountValue. Key: IssuerOptionValue, Value: 0.00, Currency: JPY, AccountName: DU4960545
+UpdateAccountValue. Key: IssuerOptionValue, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: Leverage-S, Value: 0.01, Currency: , AccountName: DU4960545
+UpdateAccountValue. Key: LookAheadAvailableFunds, Value: 1159228.68, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: LookAheadAvailableFunds-C, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: LookAheadAvailableFunds-P, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: LookAheadAvailableFunds-S, Value: 1159228.68, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: LookAheadExcessLiquidity, Value: 1161579.11, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: LookAheadExcessLiquidity-C, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: LookAheadExcessLiquidity-P, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: LookAheadExcessLiquidity-S, Value: 1161579.11, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: LookAheadInitMarginReq, Value: 6913.42, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: LookAheadInitMarginReq-C, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: LookAheadInitMarginReq-P, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: LookAheadInitMarginReq-S, Value: 6913.42, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: LookAheadMaintMarginReq, Value: 4562.99, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: LookAheadMaintMarginReq-C, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: LookAheadMaintMarginReq-P, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: LookAheadMaintMarginReq-S, Value: 4562.99, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: LookAheadNextChange, Value: 1757165400, Currency: , AccountName: DU4960545
+UpdateAccountValue. Key: MaintMarginReq, Value: 4562.99, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: MaintMarginReq-C, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: MaintMarginReq-P, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: MaintMarginReq-S, Value: 4562.99, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: MoneyMarketFundValue, Value: 0.00, Currency: BASE, AccountName: DU4960545
+UpdateAccountValue. Key: MoneyMarketFundValue, Value: 0.00, Currency: CAD, AccountName: DU4960545
+UpdateAccountValue. Key: MoneyMarketFundValue, Value: 0.00, Currency: EUR, AccountName: DU4960545
+UpdateAccountValue. Key: MoneyMarketFundValue, Value: 0.00, Currency: GBP, AccountName: DU4960545
+UpdateAccountValue. Key: MoneyMarketFundValue, Value: 0.00, Currency: JPY, AccountName: DU4960545
+UpdateAccountValue. Key: MoneyMarketFundValue, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: MutualFundValue, Value: 0.00, Currency: BASE, AccountName: DU4960545
+UpdateAccountValue. Key: MutualFundValue, Value: 0.00, Currency: CAD, AccountName: DU4960545
+UpdateAccountValue. Key: MutualFundValue, Value: 0.00, Currency: EUR, AccountName: DU4960545
+UpdateAccountValue. Key: MutualFundValue, Value: 0.00, Currency: GBP, AccountName: DU4960545
+UpdateAccountValue. Key: MutualFundValue, Value: 0.00, Currency: JPY, AccountName: DU4960545
+UpdateAccountValue. Key: MutualFundValue, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: NLVAndMarginInReview, Value: false, Currency: , AccountName: DU4960545
+UpdateAccountValue. Key: NetDividend, Value: 0.00, Currency: BASE, AccountName: DU4960545
+UpdateAccountValue. Key: NetDividend, Value: 0.00, Currency: CAD, AccountName: DU4960545
+UpdateAccountValue. Key: NetDividend, Value: 0.00, Currency: EUR, AccountName: DU4960545
+UpdateAccountValue. Key: NetDividend, Value: 0.00, Currency: GBP, AccountName: DU4960545
+UpdateAccountValue. Key: NetDividend, Value: 0.00, Currency: JPY, AccountName: DU4960545
+UpdateAccountValue. Key: NetDividend, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: NetLiquidation, Value: 1166633.91, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: NetLiquidation-C, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: NetLiquidation-P, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: NetLiquidation-S, Value: 1166633.91, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: NetLiquidationByCurrency, Value: 1166633.9148, Currency: BASE, AccountName: DU4960545
+UpdateAccountValue. Key: NetLiquidationByCurrency, Value: -5105.43, Currency: CAD, AccountName: DU4960545
+UpdateAccountValue. Key: NetLiquidationByCurrency, Value: -11.71, Currency: EUR, AccountName: DU4960545
+UpdateAccountValue. Key: NetLiquidationByCurrency, Value: -13.69, Currency: GBP, AccountName: DU4960545
+UpdateAccountValue. Key: NetLiquidationByCurrency, Value: 89445.08, Currency: JPY, AccountName: DU4960545
+UpdateAccountValue. Key: NetLiquidationByCurrency, Value: 1169751.2902, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: NetLiquidationUncertainty, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: OptionMarketValue, Value: 0.00, Currency: BASE, AccountName: DU4960545
+UpdateAccountValue. Key: OptionMarketValue, Value: 0.00, Currency: CAD, AccountName: DU4960545
+UpdateAccountValue. Key: OptionMarketValue, Value: 0.00, Currency: EUR, AccountName: DU4960545
+UpdateAccountValue. Key: OptionMarketValue, Value: 0.00, Currency: GBP, AccountName: DU4960545
+UpdateAccountValue. Key: OptionMarketValue, Value: 0.00, Currency: JPY, AccountName: DU4960545
+UpdateAccountValue. Key: OptionMarketValue, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: PASharesValue, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: PASharesValue-C, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: PASharesValue-P, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: PASharesValue-S, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: PhysicalCertificateValue, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: PhysicalCertificateValue-C, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: PhysicalCertificateValue-P, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: PhysicalCertificateValue-S, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: PostExpirationExcess, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: PostExpirationExcess-C, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: PostExpirationExcess-P, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: PostExpirationExcess-S, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: PostExpirationMargin, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: PostExpirationMargin-C, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: PostExpirationMargin-P, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: PostExpirationMargin-S, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: PreviousDayEquityWithLoanValue, Value: 1166163.41, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: PreviousDayEquityWithLoanValue-S, Value: 1166163.41, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: RealCurrency, Value: BASE, Currency: BASE, AccountName: DU4960545
+UpdateAccountValue. Key: RealCurrency, Value: CAD, Currency: CAD, AccountName: DU4960545
+UpdateAccountValue. Key: RealCurrency, Value: EUR, Currency: EUR, AccountName: DU4960545
+UpdateAccountValue. Key: RealCurrency, Value: GBP, Currency: GBP, AccountName: DU4960545
+UpdateAccountValue. Key: RealCurrency, Value: JPY, Currency: JPY, AccountName: DU4960545
+UpdateAccountValue. Key: RealCurrency, Value: USD, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: RealizedPnL, Value: 0.00, Currency: BASE, AccountName: DU4960545
+UpdateAccountValue. Key: RealizedPnL, Value: 0.00, Currency: CAD, AccountName: DU4960545
+UpdateAccountValue. Key: RealizedPnL, Value: 0.00, Currency: EUR, AccountName: DU4960545
+UpdateAccountValue. Key: RealizedPnL, Value: 0.00, Currency: GBP, AccountName: DU4960545
+UpdateAccountValue. Key: RealizedPnL, Value: 0.00, Currency: JPY, AccountName: DU4960545
+UpdateAccountValue. Key: RealizedPnL, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: RegTEquity, Value: 1166633.91, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: RegTEquity-S, Value: 1166633.91, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: RegTMargin, Value: 4550.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: RegTMargin-S, Value: 4550.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: SMA, Value: 1162083.91, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: SMA-S, Value: 1162083.91, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: SegmentTitle-C, Value: US Commodities, Currency: , AccountName: DU4960545
+UpdateAccountValue. Key: SegmentTitle-P, Value: Crypto at Paxos, Currency: , AccountName: DU4960545
+UpdateAccountValue. Key: SegmentTitle-S, Value: US Securities, Currency: , AccountName: DU4960545
+UpdateAccountValue. Key: SettledCashByDate, Value: 20250906:1175310.96;20250908:1172235.48, Currency: , AccountName: DU4960545
+UpdateAccountValue. Key: SettledCashByDate-C, Value: 20250906:0, Currency: , AccountName: DU4960545
+UpdateAccountValue. Key: SettledCashByDate-P, Value: 20250906:0, Currency: , AccountName: DU4960545
+UpdateAccountValue. Key: SettledCashByDate-S, Value: 20250906:1175310.96;20250908:1172235.48, Currency: , AccountName: DU4960545
+UpdateAccountValue. Key: StockMarketValue, Value: -2976.00, Currency: BASE, AccountName: DU4960545
+UpdateAccountValue. Key: StockMarketValue, Value: 0.00, Currency: CAD, AccountName: DU4960545
+UpdateAccountValue. Key: StockMarketValue, Value: 0.00, Currency: EUR, AccountName: DU4960545
+UpdateAccountValue. Key: StockMarketValue, Value: 0.00, Currency: GBP, AccountName: DU4960545
+UpdateAccountValue. Key: StockMarketValue, Value: 0.00, Currency: JPY, AccountName: DU4960545
+UpdateAccountValue. Key: StockMarketValue, Value: -2976.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: TBillValue, Value: 0.00, Currency: BASE, AccountName: DU4960545
+UpdateAccountValue. Key: TBillValue, Value: 0.00, Currency: CAD, AccountName: DU4960545
+UpdateAccountValue. Key: TBillValue, Value: 0.00, Currency: EUR, AccountName: DU4960545
+UpdateAccountValue. Key: TBillValue, Value: 0.00, Currency: GBP, AccountName: DU4960545
+UpdateAccountValue. Key: TBillValue, Value: 0.00, Currency: JPY, AccountName: DU4960545
+UpdateAccountValue. Key: TBillValue, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: TBondValue, Value: 0.00, Currency: BASE, AccountName: DU4960545
+UpdateAccountValue. Key: TBondValue, Value: 0.00, Currency: CAD, AccountName: DU4960545
+UpdateAccountValue. Key: TBondValue, Value: 0.00, Currency: EUR, AccountName: DU4960545
+UpdateAccountValue. Key: TBondValue, Value: 0.00, Currency: GBP, AccountName: DU4960545
+UpdateAccountValue. Key: TBondValue, Value: 0.00, Currency: JPY, AccountName: DU4960545
+UpdateAccountValue. Key: TBondValue, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: TotalCashBalance, Value: 1169118.1046, Currency: BASE, AccountName: DU4960545
+UpdateAccountValue. Key: TotalCashBalance, Value: -5105.43, Currency: CAD, AccountName: DU4960545
+UpdateAccountValue. Key: TotalCashBalance, Value: -11.71, Currency: EUR, AccountName: DU4960545
+UpdateAccountValue. Key: TotalCashBalance, Value: -13.69, Currency: GBP, AccountName: DU4960545
+UpdateAccountValue. Key: TotalCashBalance, Value: 89445.08, Currency: JPY, AccountName: DU4960545
+UpdateAccountValue. Key: TotalCashBalance, Value: 1172235.48, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: TotalCashValue, Value: 1169118.10, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: TotalCashValue-C, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: TotalCashValue-P, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: TotalCashValue-S, Value: 1169118.10, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: TotalDebitCardPendingCharges, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: TotalDebitCardPendingCharges-C, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: TotalDebitCardPendingCharges-P, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: TotalDebitCardPendingCharges-S, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: TradingType-S, Value: STKNOPT, Currency: , AccountName: DU4960545
+UpdateAccountValue. Key: UnrealizedPnL, Value: -19.08, Currency: BASE, AccountName: DU4960545
+UpdateAccountValue. Key: UnrealizedPnL, Value: 0.00, Currency: CAD, AccountName: DU4960545
+UpdateAccountValue. Key: UnrealizedPnL, Value: 0.00, Currency: EUR, AccountName: DU4960545
+UpdateAccountValue. Key: UnrealizedPnL, Value: 0.00, Currency: GBP, AccountName: DU4960545
+UpdateAccountValue. Key: UnrealizedPnL, Value: 0.00, Currency: JPY, AccountName: DU4960545
+UpdateAccountValue. Key: UnrealizedPnL, Value: -19.08, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: WarrantValue, Value: 0.00, Currency: BASE, AccountName: DU4960545
+UpdateAccountValue. Key: WarrantValue, Value: 0.00, Currency: CAD, AccountName: DU4960545
+UpdateAccountValue. Key: WarrantValue, Value: 0.00, Currency: EUR, AccountName: DU4960545
+UpdateAccountValue. Key: WarrantValue, Value: 0.00, Currency: GBP, AccountName: DU4960545
+UpdateAccountValue. Key: WarrantValue, Value: 0.00, Currency: JPY, AccountName: DU4960545
+UpdateAccountValue. Key: WarrantValue, Value: 0.00, Currency: USD, AccountName: DU4960545
+UpdateAccountValue. Key: WhatIfPMEnabled, Value: true, Currency: , AccountName: DU4960545
+UpdatePortfolio. QBTS, STK @ : Quantity: 200, MarketPrice: 15.3100004, MarketValue: 3062, AverageCost: 15.405022, UnrealizedPNL: -19, RealizedPNL: 0, AccountName: DU4960545Currency: USD, LocalSymbolQBTS, TradingClass: QBTS
+Portfolio Updated @ ==> 9/6/2025 7:57:58 AM
+UpdateAccountTime. Time: 02:32
+
+UpdatePortfolio. QUBT, STK @ : Quantity: -200, MarketPrice: 15.1199999, MarketValue: -3024, AverageCost: 15.184812, UnrealizedPNL: 12.96, RealizedPNL: 0, AccountName: DU4960545Currency: USD, LocalSymbolQUBT, TradingClass: SCM
+Portfolio Updated @ ==> 9/6/2025 7:57:58 AM
+UpdateAccountTime. Time: 02:32
+
+UpdatePortfolio. RGTI, STK @ : Quantity: -200, MarketPrice: 15.0699997, MarketValue: -3014, AverageCost: 15.004812, UnrealizedPNL: -13.04, RealizedPNL: 0, AccountName: DU4960545Currency: USD, LocalSymbolRGTI, TradingClass: SCM
+Portfolio Updated @ ==> 9/6/2025 7:57:58 AM
+UpdateAccountTime. Time: 02:32
+
+UpdateAccountTime. Time: 07:57
+
+Account download finished: DU4960545
+
+2025-09-06 07:57:58,805 INFO Ugochukwu_TWS_CS.ibkr.IbkrService - OpenOrder. PermID: 403008709, ClientId: 0, OrderId: 38397, Account: DU4960545, Symbol: QUBT, SecType: STK , Exchange: SMART, Action: BUY, OrderType: TRAIL, TotalQty: 200, CashQty: 0, LmtPrice: 0, AuxPrice: 1.7976931348623157E+308, Status: PreSubmitted
+2025-09-06 07:57:58,805 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Start Handle Open Order Acknowledgement for OrderId: 38397, PermId: 403008709, Symbol: QUBT, TempOrdersCount: 0, _submittedOrdersCount: 3
+2025-09-06 07:57:58,805 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Could not Find Temp OrderId: 38397 in _tempOrders:
+2025-09-06 07:57:58,805 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Complete Handle Open Order Acknowledgement for OrderId: 38397,  PermId: 403008709, Symbol: QUBT, TempOrdersCount: 0, _submittedOrdersCount: 3
+2025-09-06 07:57:58,805 INFO Ugochukwu_TWS_CS.ibkr.IbkrService - Complete OpenOrder. Symbol: QUBT, Status: PreSubmitted, PermID: 403008709, OrderId: 38397, Action: DU4960545, OrderType: TRAIL 
+2025-09-06 07:57:58,805 INFO Ugochukwu_TWS_CS.ibkr.IbkrService - OrderStatus. Id: 38397, Status: PreSubmitted, Filled: 0, Remaining: 200, AvgFillPrice: 0, PermId: 403008709, ParentId: 0, LastFillPrice: 0, ClientId: 0, WhyHeld: trigger, MktCapPrice: 0
+2025-09-06 07:57:58,805 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Start UpdateOrderStatus for OrderId: 38397, PermId: 403008709, Status: PreSubmitted, 
+Account = 
+Ticker = 
+SecType = STK
+OrderType = 
+Account = 
+Status = PreSubmitted
+Action = 
+TotalQty = 0
+LmtPrice = 0
+ParentEntryPrice = 0
+AuxPrice = 0
+TrailStopPrice = 0
+TrailPercentage = 0
+ParentOrderId: 0
+OrderId = 38397
+ClientId = 0
+CashQyt = 0
+Exchange = SMART
+Currency = USD
+ActiveStartTime = 
+ActiveStopTime = 
+GoodTillDate = 
+ 
+2025-09-06 07:57:58,805 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Could not Find Temp OrderId: 38397 in _tempOrders:
+2025-09-06 07:57:58,805 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Complete UpdateOrderStatus for OrderId: 38397, PermId: 403008709. Status: PreSubmitted
+Account = DU4960545
+Ticker = QUBT
+SecType = STK
+OrderType = TRAIL
+Account = DU4960545
+Status = PreSubmitted
+Action = BUY
+TotalQty = 200
+LmtPrice = 0
+ParentEntryPrice = 0
+AuxPrice = 1.7976931348623157E+308
+TrailStopPrice = 15.28
+TrailPercentage = 1.24
+ParentOrderId: 0
+OrderId = 38397
+ClientId = 0
+CashQyt = 0
+Exchange = SMART
+Currency = USD
+ActiveStartTime = 
+ActiveStopTime = 
+GoodTillDate = 
+ 
+2025-09-06 07:57:58,806 INFO Ugochukwu_TWS_CS.ibkr.IbkrService - OpenOrder. PermID: 403008711, ClientId: 0, OrderId: 38399, Account: DU4960545, Symbol: QBTS, SecType: STK , Exchange: SMART, Action: SELL, OrderType: TRAIL, TotalQty: 200, CashQty: 0, LmtPrice: 0, AuxPrice: 1.7976931348623157E+308, Status: PreSubmitted
+2025-09-06 07:57:58,806 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Start Handle Open Order Acknowledgement for OrderId: 38399, PermId: 403008711, Symbol: QBTS, TempOrdersCount: 0, _submittedOrdersCount: 3
+2025-09-06 07:57:58,806 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Could not Find Temp OrderId: 38399 in _tempOrders:
+2025-09-06 07:57:58,806 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Complete Handle Open Order Acknowledgement for OrderId: 38399,  PermId: 403008711, Symbol: QBTS, TempOrdersCount: 0, _submittedOrdersCount: 3
+2025-09-06 07:57:58,806 INFO Ugochukwu_TWS_CS.ibkr.IbkrService - Complete OpenOrder. Symbol: QBTS, Status: PreSubmitted, PermID: 403008711, OrderId: 38399, Action: DU4960545, OrderType: TRAIL 
+2025-09-06 07:57:58,806 INFO Ugochukwu_TWS_CS.ibkr.IbkrService - OrderStatus. Id: 38399, Status: PreSubmitted, Filled: 0, Remaining: 200, AvgFillPrice: 0, PermId: 403008711, ParentId: 0, LastFillPrice: 0, ClientId: 0, WhyHeld: trigger, MktCapPrice: 0
+2025-09-06 07:57:58,806 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Start UpdateOrderStatus for OrderId: 38399, PermId: 403008711, Status: PreSubmitted, 
+Account = 
+Ticker = 
+SecType = STK
+OrderType = 
+Account = 
+Status = PreSubmitted
+Action = 
+TotalQty = 0
+LmtPrice = 0
+ParentEntryPrice = 0
+AuxPrice = 0
+TrailStopPrice = 0
+TrailPercentage = 0
+ParentOrderId: 0
+OrderId = 38399
+ClientId = 0
+CashQyt = 0
+Exchange = SMART
+Currency = USD
+ActiveStartTime = 
+ActiveStopTime = 
+GoodTillDate = 
+ 
+2025-09-06 07:57:58,806 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Could not Find Temp OrderId: 38399 in _tempOrders:
+2025-09-06 07:57:58,806 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Complete UpdateOrderStatus for OrderId: 38399, PermId: 403008711. Status: PreSubmitted
+Account = DU4960545
+Ticker = QBTS
+SecType = STK
+OrderType = TRAIL
+Account = DU4960545
+Status = PreSubmitted
+Action = SELL
+TotalQty = 200
+LmtPrice = 0
+ParentEntryPrice = 0
+AuxPrice = 1.7976931348623157E+308
+TrailStopPrice = 15.2
+TrailPercentage = 1.24
+ParentOrderId: 0
+OrderId = 38399
+ClientId = 0
+CashQyt = 0
+Exchange = SMART
+Currency = USD
+ActiveStartTime = 
+ActiveStopTime = 
+GoodTillDate = 
+ 
+2025-09-06 07:57:58,806 INFO Ugochukwu_TWS_CS.ibkr.IbkrService - OpenOrder. PermID: 403008707, ClientId: 0, OrderId: 38395, Account: DU4960545, Symbol: RGTI, SecType: STK , Exchange: SMART, Action: BUY, OrderType: TRAIL, TotalQty: 200, CashQty: 0, LmtPrice: 0, AuxPrice: 1.7976931348623157E+308, Status: PreSubmitted
+2025-09-06 07:57:58,806 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Start Handle Open Order Acknowledgement for OrderId: 38395, PermId: 403008707, Symbol: RGTI, TempOrdersCount: 0, _submittedOrdersCount: 3
+2025-09-06 07:57:58,806 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Could not Find Temp OrderId: 38395 in _tempOrders:
+2025-09-06 07:57:58,807 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Complete Handle Open Order Acknowledgement for OrderId: 38395,  PermId: 403008707, Symbol: RGTI, TempOrdersCount: 0, _submittedOrdersCount: 3
+2025-09-06 07:57:58,807 INFO Ugochukwu_TWS_CS.ibkr.IbkrService - Complete OpenOrder. Symbol: RGTI, Status: PreSubmitted, PermID: 403008707, OrderId: 38395, Action: DU4960545, OrderType: TRAIL 
+2025-09-06 07:57:58,807 INFO Ugochukwu_TWS_CS.ibkr.IbkrService - OrderStatus. Id: 38395, Status: PreSubmitted, Filled: 0, Remaining: 200, AvgFillPrice: 0, PermId: 403008707, ParentId: 0, LastFillPrice: 0, ClientId: 0, WhyHeld: trigger, MktCapPrice: 0
+2025-09-06 07:57:58,807 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Start UpdateOrderStatus for OrderId: 38395, PermId: 403008707, Status: PreSubmitted, 
+Account = 
+Ticker = 
+SecType = STK
+OrderType = 
+Account = 
+Status = PreSubmitted
+Action = 
+TotalQty = 0
+LmtPrice = 0
+ParentEntryPrice = 0
+AuxPrice = 0
+TrailStopPrice = 0
+TrailPercentage = 0
+ParentOrderId: 0
+OrderId = 38395
+ClientId = 0
+CashQyt = 0
+Exchange = SMART
+Currency = USD
+ActiveStartTime = 
+ActiveStopTime = 
+GoodTillDate = 
+ 
+2025-09-06 07:57:58,807 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Could not Find Temp OrderId: 38395 in _tempOrders:
+2025-09-06 07:57:58,807 INFO Ugochukwu_TWS_CS.IbkrData.OrderStore - Complete UpdateOrderStatus for OrderId: 38395, PermId: 403008707. Status: PreSubmitted
+Account = DU4960545
+Ticker = RGTI
+SecType = STK
+OrderType = TRAIL
+Account = DU4960545
+Status = PreSubmitted
+Action = BUY
+TotalQty = 200
+LmtPrice = 0
+ParentEntryPrice = 0
+AuxPrice = 1.7976931348623157E+308
+TrailStopPrice = 15.19
+TrailPercentage = 1.24
+ParentOrderId: 0
+OrderId = 38395
+ClientId = 0
+CashQyt = 0
+Exchange = SMART
+Currency = USD
+ActiveStartTime = 
+ActiveStopTime = 
+GoodTillDate = 
+ 
+openOrderEnd
+id=1086 minTick = 0.0001 bboExchange = a60001 snapshotPermissions = 0
+MarketDataType. 1086, Type: 1
+
+Tick Size for: _ticker Id:1086, Field: 0, Size: 0
+Tick Size for: _ticker Id:1086, Field: 3, Size: 0
+Tick Size for: _ticker Id:1086, Field: 0, Size: 0
+Tick Size for: _ticker Id:1086, Field: 3, Size: 0
+Tick Size for: _ticker Id:1086, Field: 5, Size: 0
+Tick Size for: _ticker Id:1086, Field: 8, Size: 0
+Tick Generic. _ticker Id:1086, Field: 49, Value: 0
+id=1087 minTick = 0.0001 bboExchange = 9c0001 snapshotPermissions = 0
+MarketDataType. 1087, Type: 1
+
+Tick Size for: _ticker Id:1087, Field: 0, Size: 0
+Tick Size for: _ticker Id:1087, Field: 3, Size: 0
+Tick Size for: _ticker Id:1087, Field: 0, Size: 0
+Tick Size for: _ticker Id:1087, Field: 3, Size: 0
+Tick Size for: _ticker Id:1087, Field: 5, Size: 0
+Tick Size for: _ticker Id:1087, Field: 8, Size: 0
+Tick Generic. _ticker Id:1087, Field: 49, Value: 0
+id=1088 minTick = 0.0001 bboExchange = 9c0001 snapshotPermissions = 0
+MarketDataType. 1088, Type: 1
+
+Tick Size for: _ticker Id:1088, Field: 0, Size: 0
+Tick Size for: _ticker Id:1088, Field: 3, Size: 0
+Tick Size for: _ticker Id:1088, Field: 0, Size: 0
+Tick Size for: _ticker Id:1088, Field: 3, Size: 0
+Tick Size for: _ticker Id:1088, Field: 5, Size: 0
+Tick Size for: _ticker Id:1088, Field: 8, Size: 0
+Tick Generic. _ticker Id:1088, Field: 49, Value: 0
+MarketDataType. 1089, Type: 1
+
+id=1089 minTick = 0.01 bboExchange = 9c0001 snapshotPermissions = 3
+Tick Size for: _ticker Id:1089, Field: 0, Size: 79228162514264337593543950335
+Tick Size for: _ticker Id:1089, Field: 3, Size: 79228162514264337593543950335
+MarketDataType. 1090, Type: 1
+
+id=1090 minTick = 0.0001 bboExchange = 9c0001 snapshotPermissions = 3
+Tick Size for: _ticker Id:1090, Field: 0, Size: 79228162514264337593543950335
+Tick Size for: _ticker Id:1090, Field: 3, Size: 79228162514264337593543950335
+Tick Size for: _ticker Id:1090, Field: 0, Size: 0
+Tick Size for: _ticker Id:1090, Field: 3, Size: 0
+MarketDataType. 1091, Type: 1
+
+id=1091 minTick = 0.01 bboExchange = a60001 snapshotPermissions = 3
+Tick Size for: _ticker Id:1091, Field: 0, Size: 79228162514264337593543950335
+Tick Size for: _ticker Id:1091, Field: 3, Size: 79228162514264337593543950335
+MarketDataType. 1092, Type: 1
+
+id=1092 minTick = 0.0001 bboExchange = a60001 snapshotPermissions = 3
+Tick Size for: _ticker Id:1092, Field: 0, Size: 79228162514264337593543950335
+Tick Size for: _ticker Id:1092, Field: 3, Size: 79228162514264337593543950335
+MarketDataType. 1093, Type: 1
+
+id=1093 minTick = 0.0001 bboExchange = 9c0001 snapshotPermissions = 3
+Tick Size for: _ticker Id:1093, Field: 0, Size: 79228162514264337593543950335
+Tick Size for: _ticker Id:1093, Field: 3, Size: 79228162514264337593543950335
+Tick Size for: _ticker Id:1089, Field: 8, Size: 0
+Tick Size for: _ticker Id:1091, Field: 5, Size: 0
+Tick Size for: _ticker Id:1089, Field: 5, Size: 0
+Tick Size for: _ticker Id:1090, Field: 5, Size: 0
+Tick Size for: _ticker Id:1091, Field: 8, Size: 0
+Tick Size for: _ticker Id:1090, Field: 8, Size: 0
+Tick Size for: _ticker Id:1089, Field: 0, Size: 0
+Tick S
